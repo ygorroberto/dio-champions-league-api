@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Lionel Messi",
+    "position": "Forward",
+    "nationality": "Argentina",
+    "club": "Inter Miami",
+    "overall": 93,
+    "age": 37
+  },
+  {
+    "id": 2,
+    "name": "Cristiano Ronaldo",
+    "position": "Forward",
+    "nationality": "Portugal",
+    "club": "Al-Nassr",
+    "overall": 91,
+    "age": 40
+  },
+  {
+    "id": 3,
+    "name": "Neymar Jr",
+    "position": "Forward",
+    "nationality": "Brazil",
+    "club": "Al Hilal",
+    "overall": 89,
+    "age": 33
+  },
+  {
+    "id": 4,
+    "name": "Kylian Mbappé",
+    "position": "Forward",
+    "nationality": "France",
+    "club": "Real Madrid",
+    "overall": 92,
+    "age": 26
+  },
+  {
+    "id": 5,
+    "name": "Erling Haaland",
+    "position": "Forward",
+    "nationality": "Norway",
+    "club": "Manchester City",
+    "overall": 91,
+    "age": 25
+  },
+  {
+    "id": 6,
+    "name": "Kevin De Bruyne",
+    "position": "Midfielder",
+    "nationality": "Belgium",
+    "club": "Manchester City",
+    "overall": 90,
+    "age": 34
+  },
+  {
+    "id": 7,
+    "name": "Mohamed Salah",
+    "position": "Forward",
+    "nationality": "Egypt",
+    "club": "Liverpool",
+    "overall": 89,
+    "age": 33
+  },
+  {
+    "id": 8,
+    "name": "Robert Lewandowski",
+    "position": "Forward",
+    "nationality": "Poland",
+    "club": "Barcelona",
+    "overall": 89,
+    "age": 36
+  },
+  {
+    "id": 9,
+    "name": "Karim Benzema",
+    "position": "Forward",
+    "nationality": "France",
+    "club": "Al-Ittihad",
+    "overall": 88,
+    "age": 37
+  },
+  {
+    "id": 10,
+    "name": "Luka Modrić",
+    "position": "Midfielder",
+    "nationality": "Croatia",
+    "club": "Real Madrid",
+    "overall": 87,
+    "age": 39
+  },
+  {
+    "id": 11,
+    "name": "Virgil van Dijk",
+    "position": "Defender",
+    "nationality": "Netherlands",
+    "club": "Liverpool",
+    "overall": 88,
+    "age": 34
+  },
+  {
+    "id": 12,
+    "name": "Harry Kane",
+    "position": "Forward",
+    "nationality": "England",
+    "club": "Bayern Munich",
+    "overall": 90,
+    "age": 32
+  },
+  {
+    "id": 13,
+    "name": "Vinícius Júnior",
+    "position": "Forward",
+    "nationality": "Brazil",
+    "club": "Real Madrid",
+    "overall": 90,
+    "age": 25
+  },
+  {
+    "id": 14,
+    "name": "Bruno Fernandes",
+    "position": "Midfielder",
+    "nationality": "Portugal",
+    "club": "Manchester United",
+    "overall": 87,
+    "age": 31
+  },
+  {
+    "id": 15,
+    "name": "Rodri",
+    "position": "Midfielder",
+    "nationality": "Spain",
+    "club": "Manchester City",
+    "overall": 89,
+    "age": 29
+  },
+  {
+    "id": 16,
+    "name": "Thibaut Courtois",
+    "position": "Goalkeeper",
+    "nationality": "Belgium",
+    "club": "Real Madrid",
+    "overall": 90,
+    "age": 33
+  },
+  {
+    "id": 17,
+    "name": "Marc-André ter Stegen",
+    "position": "Goalkeeper",
+    "nationality": "Germany",
+    "club": "Barcelona",
+    "overall": 88,
+    "age": 33
+  },
+  {
+    "id": 18,
+    "name": "Pedri",
+    "position": "Midfielder",
+    "nationality": "Spain",
+    "club": "Barcelona",
+    "overall": 87,
+    "age": 22
+  },
+  {
+    "id": 19,
+    "name": "Phil Foden",
+    "position": "Midfielder",
+    "nationality": "England",
+    "club": "Manchester City",
+    "overall": 88,
+    "age": 25
+  },
+  {
+    "id": 20,
+    "name": "Jude Bellingham",
+    "position": "Midfielder",
+    "nationality": "England",
+    "club": "Real Madrid",
+    "overall": 90,
+    "age": 22
+  }
+]
